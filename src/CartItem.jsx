@@ -24,7 +24,7 @@ const CartItem = ({ onContinueShopping }) => {
   };
 
   const handleCheckoutShopping = () => {
-    alert('Próximamente: Funcionalidad de pago disponible muy pronto en Paradise.');
+    alert('Próximamente: Funcionalidad de pago disponible muy pronto.');
   };
 
   const handleIncrement = (item) => {
