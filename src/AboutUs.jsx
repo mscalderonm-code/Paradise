@@ -5,19 +5,18 @@ function AboutUs() {
   return (
     <div className="about-us-container">
       <p className="about-us-description">
-        Bienvenido a Paradise, donde cada página abre la puerta a un nuevo mundo.
+        Bienvenido a Paradise Nursery, donde el verde se encuentra con la serenidad.
       </p>
       <p className="about-us-content">
-        En Paradise, nos apasiona acercar la lectura y el conocimiento a cada rincón de tu hogar.
-        Nuestra misión es ofrecer una cuidada selección de libros de alta calidad que no solo
-        entretienen, sino que también inspiran, educan y transforman. Desde grandes clásicos de la
-        ficción hasta obras esenciales de crecimiento personal y tecnología, tenemos la lectura ideal
-        para cada tipo de lector.
+        En Paradise Nursery, nos apasiona acercar la naturaleza a tu hogar. Nuestra misión es ofrecer
+        una amplia gama de plantas de interior de alta calidad que no solo embellecen tu entorno,
+        sino que también contribuyen a un estilo de vida más saludable y sostenible. Desde plantas
+        purificadoras de aire hasta variedades aromáticas, tenemos algo para cada amante de las plantas.
       </p>
       <p className="about-us-content">
-        Nuestro equipo de curadores literarios se dedica a seleccionar ediciones impecables y
-        títulos inolvidables. Ya seas un lector voraz o estés buscando tu próxima gran historia, en
-        Paradise estamos aquí para acompañarte en cada capítulo.
+        Nuestro equipo de expertos se dedica a garantizar que cada planta cumpla con los más altos
+        estándares de cuidado y calidad. Ya seas un jardinero experimentado o estés comenzando tu viaje
+        botánico, estamos aquí para apoyarte en cada paso del camino.
       </p>
     </div>
   );
