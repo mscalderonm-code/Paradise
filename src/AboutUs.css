@@ -6,12 +6,14 @@
   border-radius: 10px;
   line-height: 1.6;
 }
+
 .about-us-description {
   font-size: 1.3rem;
   font-weight: bold;
   margin-bottom: 12px;
-  color: #fbbf24;
+  color: #86efac;
 }
+
 .about-us-content {
   margin-bottom: 12px;
   font-size: 1rem;
