@@ -20,9 +20,9 @@ function App() {
         <div className="background-image"></div>
         <div className="content">
           <div className="landing_content">
-            <h1>Bienvenido a Paradise</h1>
+            <h1>Bienvenido a Paradise Nursery</h1>
             <div className="divider"></div>
-            <p>Tu librería virtual donde cada página cobra vida</p>
+            <p>Donde el verde se encuentra con la serenidad</p>
             <button className="get-started-button" onClick={handleGetStartedClick}>
               Comenzar
             </button>
