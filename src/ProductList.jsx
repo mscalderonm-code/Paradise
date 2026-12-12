@@ -12,141 +12,141 @@ function ProductList({ onHomeClick }) {
 
   const totalItemsInCart = cartItems.reduce((total, item) => total + item.quantity, 0);
 
-  const booksArray = [
+  const plantsArray = [
     {
-      category: 'Ficción y Literatura Clásica',
-      books: [
+      category: 'Plantas Purificadoras de Aire',
+      plants: [
         {
-          name: 'Cien Años de Soledad',
-          image: 'https://cdn.pixabay.com/photo/2015/11/19/21/10/glasses-1052010_1280.jpg',
-          description: 'La obra maestra del realismo mágico de Gabriel García Márquez.',
-          cost: '$18',
-        },
-        {
-          name: '1984',
-          image: 'https://cdn.pixabay.com/photo/2016/09/10/17/18/book-1659717_1280.jpg',
-          description: 'Distopía clásica de George Orwell sobre vigilancia y libertad.',
+          name: 'Lengua de Suegra',
+          image: 'https://cdn.pixabay.com/photo/2021/01/22/06/04/snake-plant-5939187_1280.jpg',
+          description: 'Produce oxígeno por la noche, mejorando la calidad del aire.',
           cost: '$15',
         },
         {
-          name: 'El Principito',
-          image: 'https://cdn.pixabay.com/photo/2015/07/27/20/16/book-863418_1280.jpg',
-          description: 'Un relato poético sobre la amistad, el amor y la esencia de la vida.',
+          name: 'Cinta (Malamadre)',
+          image: 'https://cdn.pixabay.com/photo/2018/07/11/06/47/chlorophytum-3530413_1280.jpg',
+          description: 'Filtra formaldehído y xileno del ambiente.',
           cost: '$12',
         },
         {
-          name: 'Orgullo y Prejuicio',
-          image: 'https://cdn.pixabay.com/photo/2014/09/05/18/32/old-books-436498_1280.jpg',
-          description: 'La inolvidable novela romántica y social de Jane Austen.',
-          cost: '$16',
-        },
-        {
-          name: 'Crónica de una Muerte Anunciada',
-          image: 'https://cdn.pixabay.com/photo/2016/02/16/21/07/books-1204029_1280.jpg',
-          description: 'Intriga y destino en una de las novelas más atrapantes de García Márquez.',
-          cost: '$14',
-        },
-        {
-          name: 'La Sombra del Viento',
-          image: 'https://cdn.pixabay.com/photo/2017/08/06/22/01/books-2596809_1280.jpg',
-          description: 'Un misterio literario ambientado en la Barcelona de posguerra.',
-          cost: '$20',
-        },
-      ],
-    },
-    {
-      category: 'Desarrollo Personal y Negocios',
-      books: [
-        {
-          name: 'Hábitos Atómicos',
-          image: 'https://cdn.pixabay.com/photo/2015/09/05/21/51/reading-925589_1280.jpg',
-          description: 'Cambios pequeños que generan resultados extraordinarios en tu rutina.',
-          cost: '$22',
-        },
-        {
-          name: 'Piense y Hágase Rico',
-          image: 'https://cdn.pixabay.com/photo/2018/01/17/18/43/book-3088775_1280.jpg',
-          description: 'Principios fundamentales de mentalidad y éxito financiero.',
-          cost: '$17',
-        },
-        {
-          name: 'El Poder del Ahora',
-          image: 'https://cdn.pixabay.com/photo/2016/11/29/07/22/bible-1868070_1280.jpg',
-          description: 'Una guía práctica para la atención plena y la paz interior.',
-          cost: '$19',
-        },
-        {
-          name: 'Padre Rico, Padre Pobre',
-          image: 'https://cdn.pixabay.com/photo/2015/11/19/21/14/book-1052023_1280.jpg',
-          description: 'Lecciones clave sobre educación financiera e inversión.',
+          name: 'Lirio de la Paz',
+          image: 'https://cdn.pixabay.com/photo/2019/06/12/14/14/peace-lilies-4269365_1280.jpg',
+          description: 'Elimina esporas de moho y purifica el aire interior.',
           cost: '$18',
         },
         {
-          name: 'Cómo Ganar Amigos e Influir',
-          image: 'https://cdn.pixabay.com/photo/2016/03/26/22/21/books-1281581_1280.jpg',
-          description: 'El clásico de Dale Carnegie sobre comunicación y liderazgo.',
-          cost: '$16',
+          name: 'Helecho de Boston',
+          image: 'https://cdn.pixabay.com/photo/2020/04/30/19/52/boston-fern-5114414_1280.jpg',
+          description: 'Aporta humedad natural y elimina contaminantes.',
+          cost: '$20',
         },
         {
-          name: 'El Club de las 5 de la Mañana',
-          image: 'https://cdn.pixabay.com/photo/2017/07/02/09/03/books-2463779_1280.jpg',
-          description: 'Controla tus mañanas e impulsa tu productividad diaria.',
-          cost: '$21',
+          name: 'Ficus Elástica',
+          image: 'https://cdn.pixabay.com/photo/2020/02/15/11/49/flower-4850729_1280.jpg',
+          description: 'Fácil de cuidar y excelente para absorber toxinas.',
+          cost: '$17',
+        },
+        {
+          name: 'Aloe Vera',
+          image: 'https://cdn.pixabay.com/photo/2018/04/02/07/42/leaf-3283175_1280.jpg',
+          description: 'Purifica el aire y posee propiedades medicinales calmantes.',
+          cost: '$14',
         },
       ],
     },
     {
-      category: 'Ciencia, Historia y Tecnología',
-      books: [
+      category: 'Plantas Aromáticas',
+      plants: [
         {
-          name: 'Sapiens: De Animales a Dioses',
-          image: 'https://cdn.pixabay.com/photo/2016/08/24/16/20/books-1617327_1280.jpg',
-          description: 'Una breve historia de la humanidad escrita por Yuval Noah Harari.',
-          cost: '$24',
-        },
-        {
-          name: 'Breves Respuestas a Grandes Preguntas',
-          image: 'https://cdn.pixabay.com/photo/2015/06/02/12/59/book-794978_1280.jpg',
-          description: 'Las reflexiones finales de Stephen Hawking sobre el universo.',
+          name: 'Lavanda',
+          image: 'https://images.unsplash.com/photo-1611909023032-2d6b3134ecba?q=80&w=1074&auto=format&fit=crop',
+          description: 'Aroma relajante ideal para reducir el estrés.',
           cost: '$20',
         },
         {
-          name: 'Cosmos',
-          image: 'https://cdn.pixabay.com/photo/2017/08/07/19/07/books-2606859_1280.jpg',
-          description: 'Un viaje fascinante por la astronomía y la evolución de la ciencia.',
-          cost: '$23',
+          name: 'Jazmín',
+          image: 'https://images.unsplash.com/photo-1592729645009-b96d1e63d14b?q=80&w=1170&auto=format&fit=crop',
+          description: 'Fragancia dulce que favorece un descanso reparador.',
+          cost: '$18',
         },
         {
-          name: 'Código Limpio (Clean Code)',
-          image: 'https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg',
-          description: 'Manual de estilo y buenas prácticas para el desarrollo de software.',
-          cost: '$30',
+          name: 'Romero',
+          image: 'https://cdn.pixabay.com/photo/2019/10/11/07/12/rosemary-4541241_1280.jpg',
+          description: 'Aroma revitalizante, excelente tanto para decoración como cocina.',
+          cost: '$15',
         },
         {
-          name: 'Homo Deus',
-          image: 'https://cdn.pixabay.com/photo/2016/03/09/09/14/books-1245690_1280.jpg',
-          description: 'Una mirada al futuro de la humanidad y la inteligencia artificial.',
+          name: 'Menta',
+          image: 'https://cdn.pixabay.com/photo/2016/01/07/18/16/mint-1126282_1280.jpg',
+          description: 'Aroma fresco y vigorizante, muy fácil de cultivar.',
+          cost: '$12',
+        },
+        {
+          name: 'Toronjil (Melisa)',
+          image: 'https://cdn.pixabay.com/photo/2019/09/16/07/41/balm-4480134_1280.jpg',
+          description: 'Fragancia cítrica que promueve la calma y el bienestar.',
+          cost: '$14',
+        },
+        {
+          name: 'Jacinto',
+          image: 'https://cdn.pixabay.com/photo/2019/04/07/20/20/hyacinth-4110726_1280.jpg',
+          description: 'Flores vistosas con una fragancia intensa y agradable.',
+          cost: '$22',
+        },
+      ],
+    },
+    {
+      category: 'Plantas de Bajo Mantenimiento',
+      plants: [
+        {
+          name: 'Planta ZZ',
+          image: 'https://images.unsplash.com/photo-1632207691143-643e2a9a9361?q=80&w=464&auto=format&fit=crop',
+          description: 'Tolera poca luz y riegos espaciados sin perder su brillo.',
           cost: '$25',
         },
         {
-          name: 'El Gen Egoísta',
-          image: 'https://cdn.pixabay.com/photo/2018/07/01/20/01/book-3510326_1280.jpg',
-          description: 'Obra fundamental sobre biología evolutiva de Richard Dawkins.',
-          cost: '$19',
+          name: 'Pothos',
+          image: 'https://cdn.pixabay.com/photo/2018/11/15/10/32/plants-3816945_1280.jpg',
+          description: 'Planta colgante muy resistente que crece en casi cualquier condición.',
+          cost: '$10',
+        },
+        {
+          name: 'Suculenta Echeveria',
+          image: 'https://cdn.pixabay.com/photo/2016/11/21/16/05/cacti-1846147_1280.jpg',
+          description: 'Requiere muy poca agua y luce espectacular en espacios iluminados.',
+          cost: '$18',
+        },
+        {
+          name: 'Aglaonema',
+          image: 'https://cdn.pixabay.com/photo/2014/10/10/04/27/aglaonema-482915_1280.jpg',
+          description: 'Follaje colorido que prospera en interiores con luz indirecta.',
+          cost: '$22',
+        },
+        {
+          name: 'Cast Iron (Aspidistra)',
+          image: 'https://cdn.pixabay.com/photo/2017/02/16/18/04/cast-iron-plant-2072008_1280.jpg',
+          description: 'Prácticamente indestructible, resiste cambios de temperatura y sombra.',
+          cost: '$20',
+        },
+        {
+          name: 'Cactus Pequeño',
+          image: 'https://cdn.pixabay.com/photo/2016/07/06/20/47/prickly-pear-1501307_1280.jpg',
+          description: 'Ideal para escritorios soleados con mínimo cuidado.',
+          cost: '$13',
         },
       ],
     },
   ];
 
-  const handleAddToCart = (book) => {
-    dispatch(addItem(book));
+  const handleAddToCart = (plant) => {
+    dispatch(addItem(plant));
     setAddedToCart((prevState) => ({
       ...prevState,
-      [book.name]: true,
+      [plant.name]: true,
     }));
   };
 
-  const handleBooksClick = (e) => {
+  const handlePlantsClick = (e) => {
     e.preventDefault();
     setShowCart(false);
   };
@@ -161,8 +161,8 @@ function ProductList({ onHomeClick }) {
     setShowCart(false);
   };
 
-  const isItemInCart = (bookName) => {
-    return cartItems.some((item) => item.name === bookName);
+  const isItemInCart = (plantName) => {
+    return cartItems.some((item) => item.name === plantName);
   };
 
   return (
@@ -172,14 +172,14 @@ function ProductList({ onHomeClick }) {
         <div className="tag">
           <div className="luxury">
             <img
-              src="https://cdn.pixabay.com/photo/2016/09/10/17/18/book-1659717_1280.jpg"
-              alt="Logo Paradise"
+              src="https://cdn.pixabay.com/photo/2020/08/05/13/12/eco-5465432_1280.png"
+              alt="Logo Paradise Nursery"
               style={{ width: '50px', height: '50px', borderRadius: '50%', objectFit: 'cover' }}
             />
             <a href="#home" onClick={(e) => { e.preventDefault(); onHomeClick(); }}>
               <div>
-                <h3>Paradise</h3>
-                <i>Donde cada página cobra vida</i>
+                <h3>Paradise Nursery</h3>
+                <i>Donde el verde se encuentra con la serenidad</i>
               </div>
             </a>
           </div>
@@ -192,8 +192,8 @@ function ProductList({ onHomeClick }) {
             </a>
           </div>
           <div>
-            <a href="#books" onClick={handleBooksClick}>
-              Libros
+            <a href="#plants" onClick={handlePlantsClick}>
+              Plantas
             </a>
           </div>
           <div>
@@ -206,26 +206,26 @@ function ProductList({ onHomeClick }) {
         </div>
       </nav>
 
-      {/* Vista condicional: Listado de Libros o Carrito */}
+      {/* Vista condicional: Listado de Productos o Carrito */}
       {!showCart ? (
         <div className="product-grid">
-          {booksArray.map((categoryObj, index) => (
+          {plantsArray.map((categoryObj, index) => (
             <div key={index}>
               <h1 className="plantname_heading">
                 <div className="plant_heading">{categoryObj.category}</div>
               </h1>
               <div className="product-list">
-                {categoryObj.books.map((book, bookIndex) => {
-                  const disabled = addedToCart[book.name] && isItemInCart(book.name);
+                {categoryObj.plants.map((plant, plantIndex) => {
+                  const disabled = addedToCart[plant.name] && isItemInCart(plant.name);
                   return (
-                    <div className="product-card" key={bookIndex}>
-                      <img className="product-image" src={book.image} alt={book.name} />
-                      <div className="product-title">{book.name}</div>
-                      <div className="product-description">{book.description}</div>
-                      <div className="product-price">{book.cost}</div>
+                    <div className="product-card" key={plantIndex}>
+                      <img className="product-image" src={plant.image} alt={plant.name} />
+                      <div className="product-title">{plant.name}</div>
+                      <div className="product-description">{plant.description}</div>
+                      <div className="product-price">{plant.cost}</div>
                       <button
                         className={`product-button ${disabled ? 'added-to-cart' : ''}`}
-                        onClick={() => handleAddToCart(book)}
+                        onClick={() => handleAddToCart(plant)}
                         disabled={disabled}
                       >
                         {disabled ? 'Agregado al Carrito' : 'Agregar al Carrito'}
